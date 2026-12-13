@@ -3,7 +3,6 @@ import pandas as pd
 from service import Service
 import streamlit as st
 
-
 class ManterCategoriaUI:
 
   @staticmethod
@@ -59,20 +58,17 @@ class ManterCategoriaUI:
 
   @staticmethod
   def excluir():
-        with tab4:
-      categorias = Service.categoria_listar()
-      if len(categorias) == 0:
-        st.write("Nenhuma categoria cadastrada")
-      else:
-        op = st.selectbox(
-            "Exclusão de Categorias", categorias, key="cat_sel_exc"
-        )
-        if st.button("Excluir", key="cat_btn_exc"):
-          try:
-            Service.categoria_excluir(op.get_id())
-            st.success("Categoria excluída com sucesso")
-            time.sleep(2)
-            st.rerun()
-          except ValueError as e:
-            st.error(str(e))
-
+    with tab4:
+        categorias = Service.categoria_listar()
+    if len(categorias) == 0:
+      st.write("Nenhuma categoria cadastrada")
+    else:
+      op = st.selectbox("Exclusão de Categorias", categorias, key="cat_sel_exc")
+    if st.button("Excluir", key="cat_btn_exc"):
+      try:
+        Service.categoria_excluir(op.get_id())
+        st.success("Categoria excluída com sucesso")
+        time.sleep(2)
+        st.rerun()
+      except ValueError as e:
+        st.error(str(e))
