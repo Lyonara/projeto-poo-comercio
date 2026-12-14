@@ -8,9 +8,7 @@ class LoginUI:
   def main():
     st.header("Entrar no Sistema")
     email = st.text_input("Informe o e-mail", key="login_email")
-    senha = st.text_input(
-        "Informe a senha", type="password", key="login_senha"
-    )
+    senha = st.text_input("Informe a senha", type="password", key="login_senha")
     if st.button("Entrar", key="login_btn"):
       usuario = Service.cliente_autenticar(email, senha)
       if usuario is None:

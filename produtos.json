@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "descricao": "\u00c1gua com g\u00e1s ",
+    "preco": 1.5,
+    "estoque": 10,
+    "id_categoria": 1,
+    "imagem": "imagens/images.jpeg"
+  }
+]

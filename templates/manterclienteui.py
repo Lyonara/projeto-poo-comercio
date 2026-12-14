@@ -18,7 +18,7 @@ class ManterClienteUI:
     with tab3:
       ManterClienteUI.atualizar()
     with tab4:
-      ManterClienteUI.excluir()
+      ManterClienteUI.excluir(tab4)
 
   @staticmethod
   def listar():
@@ -67,7 +67,7 @@ class ManterClienteUI:
           st.error(str(e))
 
   @staticmethod
-  def excluir():
+  def excluir(tab4):
     with tab4:
       clientes = Service.cliente_listar()
     if len(clientes) == 0:
