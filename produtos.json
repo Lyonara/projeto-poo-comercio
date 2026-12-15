@@ -6,5 +6,29 @@
     "estoque": 10,
     "id_categoria": 1,
     "imagem": "imagens/images.jpeg"
+  },
+  {
+    "id": 4,
+    "descricao": "Elsa? \u00c9 voc\u00ea?",
+    "preco": 50.0,
+    "estoque": 10,
+    "id_categoria": 5,
+    "imagem": "imagens/8823d0ba31c42757cf4dac9f47545992.jpg"
+  },
+  {
+    "id": 2,
+    "descricao": "P\u00e3o franc\u00eas",
+    "preco": 0.25,
+    "estoque": 8,
+    "id_categoria": 4,
+    "imagem": "imagens/um-cena-de-sophie-charlotte-em-ti-ti-ti-tv-globo-viralizou-10-anos-apos-a-novela-ser-exibida-pela-primeira-vez-1638307312687_v2_600x600.png"
+  },
+  {
+    "id": 3,
+    "descricao": "Miojo Italiano",
+    "preco": 20.0,
+    "estoque": 8,
+    "id_categoria": 2,
+    "imagem": "imagens/images (1).jpeg"
   }
 ]

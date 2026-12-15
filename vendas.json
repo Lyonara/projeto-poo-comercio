@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "data": "2026-12-15T10:40:05.758898",
+    "carrinho": false,
+    "total": 40.0,
+    "id_cliente": 2,
+    "id_entregador": 1,
+    "situacao": "Pedido entregue"
+  },
+  {
+    "id": 2,
+    "data": "2026-12-15T10:39:42.689362",
+    "carrinho": false,
+    "total": 0.5,
+    "id_cliente": 3,
+    "id_entregador": 1,
+    "situacao": "Pedido entregue"
+  }
+]

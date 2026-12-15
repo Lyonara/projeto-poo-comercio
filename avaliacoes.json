@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "id_cliente": 2,
+    "id_produto": 4,
+    "nota": 5,
+    "comentario": "Ameiii!!! Nota d\u00f3."
+  },
+  {
+    "id": 2,
+    "id_cliente": 2,
+    "id_produto": 3,
+    "nota": 5,
+    "comentario": "Que isso??"
+  }
+]

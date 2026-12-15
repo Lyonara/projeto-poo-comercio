@@ -18,6 +18,7 @@ from templates.perfilclienteui import PerfilClienteUI
 from templates.reajustarprecoui import ReajustarPrecoUI
 from templates.visualizarcarrinhoui import VisualizarCarrinhoUI
 from templates.visualizarminhasentregasui import VisualizarMinhasEntregasUI
+from templates.listaravaliacoesui import ListarAvaliacoesUI
 
 class IndexUI:
 
@@ -87,6 +88,7 @@ class IndexUI:
             "Reajustar Preços",
             "Listar as Vendas",
             "Distribuir Entrega",
+            "Listar Avaliações",
         ],
     )
     if op == "Cadastro de Clientes":
@@ -103,6 +105,8 @@ class IndexUI:
       ListarAsVendasUI.main()
     elif op == "Distribuir Entrega":
       DistribuirEntregaUI.main()
+    elif op == "Listar Avaliações":
+      ListarAvaliacoesUI.main()
 
   @staticmethod
   def sair_do_sistema():

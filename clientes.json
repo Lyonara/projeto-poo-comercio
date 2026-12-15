@@ -12,5 +12,12 @@
     "email": "bel123@gmail.com",
     "fone": "12345678",
     "senha": "1234"
+  },
+  {
+    "id": 3,
+    "nome": "z\u00e9",
+    "email": "ze@gmail.com",
+    "fone": "12345678",
+    "senha": "1234"
   }
 ]
